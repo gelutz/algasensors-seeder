@@ -1,0 +1,18 @@
+bin/
+build/
+.settings/
+
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+### IntelliJ IDEA ###
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### VS Code ###
+.vscode/
+
+.env
+.env.*
+!.env.example
