@@ -7,7 +7,7 @@ plugins {
 
 group = 'lutz.algasensors'
 version = '0.0.1-SNAPSHOT'
-description = 'Algasensors temperature seeder service'
+description = 'Algasensors temperature generator service'
 
 java {
 	toolchain {
